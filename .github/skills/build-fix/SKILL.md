@@ -1,8 +1,8 @@
 ---
-agent: agent
-description: Systematically diagnose and fix build errors, type errors, or failing CI
+name: build-fix
+description: "Systematically diagnose and fix build errors, type errors, or failing CI"
+disable-model-invocation: true
 ---
-
 # Build Error Resolution
 
 Work through the error systematically. Fix root causes — do not suppress warnings or skip checks.
@@ -45,3 +45,4 @@ A single root cause often produces multiple error messages. After fixing, scan f
 - Never use `--no-verify` to skip hooks.
 - Never suppress type errors with `@ts-ignore` without a comment explaining why.
 - Never delete lock files without understanding why they are conflicting.
+
